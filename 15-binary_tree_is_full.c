@@ -5,8 +5,8 @@
  * @tree: pointer to the root node of the tree to check
  *
  * Description: a tree is full when every node has either 0 or 2
- * children. A leaf is full; a node with exactly one child is not;
- * a node with two children is full if both its subtrees are full.
+ * children. A leaf is full, a node with exactly one child is not,
+ * and a node with two children is full if both its subtrees are full.
  *
  * Return: 1 if the tree is full, otherwise 0 (also 0 if @tree is NULL)
  */
